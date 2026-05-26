@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Índice de Satisfacción Sexual (ISS) | Psicologuiando RD</title>
+  <link rel="stylesheet" href="styles-iss.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Banner de Portada -->
+    <img src="imagen01.png" alt="Psicologuiando RD Banner" class="banner" id="bannerImg">
+
+    <!-- Encabezado -->
+    <div class="header-brand">
+      <div class="logo-area">
+        <div class="logo-img">🌿</div>
+        <div class="brand-text">
+          <h1>Psicologuiando RD</h1>
+          <p>Índice de Satisfacción Sexual (ISS) · Hudson, Harrison & Crosscup (1981)</p>
+        </div>
+      </div>
+    </div>
+
+    <h2>💕 Índice de Satisfacción Sexual (ISS)</h2>
+    <p class="subtitle">
+      Versión en español validada · Santos Iglesias et al. (2009)<br>
+      Por favor, conteste según su experiencia actual en su vida sexual con su pareja.
+    </p>
+
+    <form id="iss-test">
+      <!-- Campo de Nombre Completo -->
+      <div class="question">
+        <h3>👤 Nombre y Apellido</h3>
+        <input type="text" id="user-name" placeholder="Escribe tu nombre completo" required>
+      </div>
+
+      <!-- Las 25 preguntas se generarán dinámicamente -->
+      <div id="questions-container"></div>
+
+      <button type="button" id="submit-btn">📧 Enviar Resultados · Generar PDF</button>
+    </form>
+  </div>
+
+  <!-- Pie de Página -->
+  <footer>
+    <p>Derechos reservados &copy; Psicologuiando R.D. | ISS · Índice de Satisfacción Sexual · Alfa de Cronbach = 0.89</p>
+  </footer>
+
+  <script src="script-iss.js"></script>
+</body>
+</html>
